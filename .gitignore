@@ -4,3 +4,8 @@ logs/
 saved_models/
 __pycache__
 .DS_Store
+# LaTeX build files
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
